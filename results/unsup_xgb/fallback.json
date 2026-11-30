@@ -1,0 +1,112 @@
+[
+ {
+  "task": "ulb",
+  "supervised_val_AP": 0.8271353508559217,
+  "labelfree_val_AP": 0.4271405182473717,
+  "supervised_test_AP": 0.7958007833998112,
+  "labelfree_test_AP": 0.09758778194746949,
+  "labelfree_test_AP_sd": 0.0029715784870030936,
+  "fallback": false,
+  "final_test_AP": 0.7958007833998112
+ },
+ {
+  "task": "banksim",
+  "supervised_val_AP": 0.8787320409408551,
+  "labelfree_val_AP": 0.416442703582965,
+  "supervised_test_AP": 0.8763767336349956,
+  "labelfree_test_AP": 0.41055295278987947,
+  "labelfree_test_AP_sd": 0.014235357494439596,
+  "fallback": false,
+  "final_test_AP": 0.8763767336349956
+ },
+ {
+  "task": "s_ffsd",
+  "supervised_val_AP": 0.40099667636785236,
+  "labelfree_val_AP": 0.18935932692625737,
+  "supervised_test_AP": 0.28961468423878783,
+  "labelfree_test_AP": 0.5350279402372627,
+  "labelfree_test_AP_sd": 0.0026080724852170075,
+  "fallback": false,
+  "final_test_AP": 0.28961468423878783
+ },
+ {
+  "task": "sapienza_5S",
+  "supervised_val_AP": 0.9135142288281592,
+  "labelfree_val_AP": 0.48627763933690016,
+  "supervised_test_AP": 0.9279889818942638,
+  "labelfree_test_AP": 0.5530188702366203,
+  "labelfree_test_AP_sd": 0.13887799164521314,
+  "fallback": false,
+  "final_test_AP": 0.9279889818942638
+ },
+ {
+  "task": "sapienza_15S",
+  "supervised_val_AP": 0.9659698011230771,
+  "labelfree_val_AP": 0.3751056895030014,
+  "supervised_test_AP": 0.9642933554877541,
+  "labelfree_test_AP": 0.32397879982359395,
+  "labelfree_test_AP_sd": 0.03293395692080671,
+  "fallback": false,
+  "final_test_AP": 0.9642933554877541
+ },
+ {
+  "task": "sapienza_25S",
+  "supervised_val_AP": 0.9728517041650168,
+  "labelfree_val_AP": 0.41104832933539087,
+  "supervised_test_AP": 0.9665180504954818,
+  "labelfree_test_AP": 0.4299012582267805,
+  "labelfree_test_AP_sd": 0.21509886961299654,
+  "fallback": false,
+  "final_test_AP": 0.9665180504954818
+ },
+ {
+  "task": "sd_stock",
+  "supervised_val_AP": 0.5219021066983643,
+  "labelfree_val_AP": 0.46825388952347896,
+  "supervised_test_AP": 0.7134181444463402,
+  "labelfree_test_AP": 0.5893652455690033,
+  "labelfree_test_AP_sd": 0.0,
+  "fallback": false,
+  "final_test_AP": 0.7134181444463402
+ },
+ {
+  "task": "sd_crypto",
+  "supervised_val_AP": 0.8386322847478421,
+  "labelfree_val_AP": 0.02113328050315948,
+  "supervised_test_AP": 0.662245100995667,
+  "labelfree_test_AP": 0.02510792383995628,
+  "labelfree_test_AP_sd": 0.002417320287723154,
+  "fallback": false,
+  "final_test_AP": 0.662245100995667
+ },
+ {
+  "task": "sd_synth",
+  "supervised_val_AP": 0.8997117837276823,
+  "labelfree_val_AP": 0.4451936972305009,
+  "supervised_test_AP": 0.9076613199549431,
+  "labelfree_test_AP": 0.5397097431891239,
+  "labelfree_test_AP_sd": 0.011529012279729302,
+  "fallback": false,
+  "final_test_AP": 0.9076613199549431
+ },
+ {
+  "task": "graph_banksim",
+  "supervised_val_AP": 0.795731825875599,
+  "labelfree_val_AP": 0.318792099377713,
+  "supervised_test_AP": 0.8052768155122378,
+  "labelfree_test_AP": 0.3187057729505667,
+  "labelfree_test_AP_sd": 0.0,
+  "fallback": false,
+  "final_test_AP": 0.8052768155122378
+ },
+ {
+  "task": "graph_s_ffsd",
+  "supervised_val_AP": 0.5944546356560768,
+  "labelfree_val_AP": 0.5559095077455649,
+  "supervised_test_AP": 0.9126577600919275,
+  "labelfree_test_AP": 0.8488358199482975,
+  "labelfree_test_AP_sd": 0.0,
+  "fallback": false,
+  "final_test_AP": 0.9126577600919275
+ }
+]
